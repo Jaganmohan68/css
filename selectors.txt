@@ -1,0 +1,15 @@
+types of selectors:
+
+Simple selectors:
+
+#tag selectors: p{}
+
+#class selectors: (.class_name{})styling + reusability + JS( if we want to connect with the js)
+
+# id selectors: (#id_name) JS( if we want to connect with the js) 
+
+2.pseudo element:
+3. pseudo calss:
+4. combinators:
+
+
